@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Check Document</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-title">Document Forgery Detector</div>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/train">Train</a>
+    </nav>
+  </header>
+
+  <main style="width:100%; display:flex; justify-content:center; padding: 60px 10px;">
+    <section class="container" style="max-width:1100px;">
+      <div style="display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap;">
+        <!-- Left: Upload & preview -->
+        <div style="flex:1; min-width:320px;">
+          <div class="section-title">Upload Image</div>
+          <input id="fileInput" type="file" accept="image/*" />
+          <button id="uploadBtn" class="btn"><i class="fa fa-check"></i> Check Document</button>
+
+          <div class="result-box" style="margin-top:16px;">
+            <div style="font-weight:600">Preview</div>
+            <div style="margin-top:10px; display:flex; justify-content:center;">
+              <img id="previewImg" src="" alt="Preview" style="width:100%; max-width:420px; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,0.5)"/>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Results -->
+        <div style="flex:1; min-width:320px;">
+          <div class="section-title">Result</div>
+
+          <div class="result-box" id="statusBox">
+            <div id="status" style="font-size:18px; font-weight:700; margin-bottom:8px">No result yet</div>
+            <div id="prob" style="color:#9ae6ff; font-weight:600"></div>
+            <div style="margin-top:8px; color:#cfcfcf">Model: <strong>CNN Classifier</strong></div>
+          </div>
+
+          <div class="result-box" style="margin-top:12px;">
+            <div style="font-weight:700; color:#4CC9F0; margin-bottom:8px">Extracted OCR Fields</div>
+            <p><strong>Name:</strong> <span id="ocrName">--</span></p>
+            <p><strong>Date of Birth:</strong> <span id="ocrDOB">--</span></p>
+            <p><strong>Gender:</strong> <span id="ocrGender">--</span></p>
+            <p><strong>Aadhaar Number:</strong> <span id="ocrAadhaar">--</span></p>
+            <details style="margin-top:8px; color:#bbb"><summary>Raw OCR</summary>
+              <pre id="ocrText" style="white-space:pre-wrap; max-height:240px; overflow:auto; margin-top:8px;">--</pre>
+            </details>
+          </div>
+
+          <div class="result-box" style="margin-top:12px;">
+            <div style="font-weight:700; color:#4CC9F0; margin-bottom:8px">Model Performance Metrics (approx)</div>
+            <p>Precision: <span id="precision">--</span></p>
+            <p>Recall: <span id="recall">--</span></p>
+            <p>F1 Score: <span id="f1">--</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Made with ❤️ — Document Forgery Detector</footer>
+
+  <script src="/static/script.js" defer></script>
+</body>
+</html>

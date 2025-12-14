@@ -1,0 +1,9 @@
+names:
+- AadhaarNumber
+- DOB
+- Gender
+- Name
+- Address
+nc: 5
+train: Aadhar-card-entity-detection-1\train\images
+val: Aadhar-card-entity-detection-1\valid\images

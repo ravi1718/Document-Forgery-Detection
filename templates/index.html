@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Document Forgery Detector — Home</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-title">Document Forgery Detector</div>
+    <nav class="nav-links">
+      <a href="/check">Check Document</a>
+      <a href="/train">Train</a>
+    </nav>
+  </header>
+
+  <main style="width:100%; display:flex; justify-content:center; padding: 40px 10px;">
+    <section class="container">
+      <div class="page-title">Document Forgery Detector </div>
+
+      <p>
+        <strong>This platform uses a CNN entity detector</strong> (Name, DOB, Gender, Aadhaar)
+        and a <strong>MobileNetV2 classifier</strong> trained from the UI to detect Real vs Fake documents.
+      </p>
+
+      <div style="display:flex; gap:28px; align-items:flex-start; margin-top:18px; flex-wrap:wrap;">
+        <div style="flex:1;">
+          <h3 class="section-title">How it works</h3>
+          <ol>
+            <li>Upload an image on <a href="/check">Check Document</a> — the system detects fields and runs OCR.</li>
+            <li>If you have new images to train the classifier, go to <a href="/train">Train</a>, drop samples in Real or Fake and click Train.</li>
+            <li>After training, the classifier updates and is used for future checks.</li>
+          </ol>
+        </div>
+
+        <div style="width:300px">
+          <h3 class="section-title">Quick Links</h3>
+          <div class="result-box">
+            <p><strong>Check Document</strong> — Extract fields & detect forgeries</p>
+            <a class="btn" href="/check"><i class="fa fa-search"></i> Go to Check</a>
+          </div>
+          <div class="result-box" style="margin-top:12px">
+            <p><strong>Train Classifier</strong> — Upload labeled samples (Real/Fake)</p>
+            <a class="btn" href="/train"><i class="fa fa-flask"></i> Go to Train</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:22px;color:#bfbfbf">
+        <ul>
+          <li>Install Tesseract OCR and ensure <code>tesseract.exe</code> is on PATH (Windows) or installed (Linux/macOS).</li>
+          <li>Use a GPU for faster classifier training.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Made with ❤️ — Document Forgery Detector</footer>
+
+  <script src="/static/script.js" defer></script>
+</body>
+</html>

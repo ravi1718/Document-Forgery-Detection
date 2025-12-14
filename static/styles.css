@@ -1,0 +1,141 @@
+/* -----------------------------------------
+   GLOBAL THEME
+--------------------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background: radial-gradient(circle at top, #111, #000);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* -----------------------------------------
+   HEADER NAVBAR
+--------------------------------------------*/
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 40px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #4CC9F0;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #eee;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #4CC9F0;
+}
+
+/* -----------------------------------------
+   MAIN CONTENT CARD
+--------------------------------------------*/
+.container {
+    margin-top: 120px;
+    width: 85%;
+    max-width: 900px;
+    padding: 40px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 153, 255, 0.2);
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.page-title {
+    font-size: 33px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #4CC9F0, #7209B7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+/* -----------------------------------------
+   BUTTONS
+--------------------------------------------*/
+.btn {
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #4CC9F0, #7209B7);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #4CC9F0;
+}
+
+/* -----------------------------------------
+   INPUTS
+--------------------------------------------*/
+input[type="file"],
+input[type="number"] {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    width: 240px;
+}
+
+/* -----------------------------------------
+   RESULT BOXES
+--------------------------------------------*/
+.result-box {
+    background: rgba(0,0,0,0.4);
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* -----------------------------------------
+   FOOTER
+--------------------------------------------*/
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 15px;
+    color: #aaa;
+}
